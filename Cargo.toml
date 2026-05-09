@@ -1,0 +1,11 @@
+[package]
+name = "vcd_bus_merge"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "vcd_bus_merge"
+path = "src/main.rs"
+
+[dependencies]
+vcd = "0.7"
